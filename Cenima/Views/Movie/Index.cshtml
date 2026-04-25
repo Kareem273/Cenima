@@ -1,0 +1,52 @@
+﻿@model List<Cenima.Models.Movie>
+
+@{
+    ViewData["Title"] = "Index";
+}
+
+<h1>Index</h1>
+
+<p>
+    <a asp-action="Create">Create New</a>
+</p>
+<table class="table">
+    <thead>
+        <tr>
+            <th>
+                Title
+            </th>
+            <th>
+               Genre
+            </th>
+            <th>
+                Duration
+            </th>
+            <th>
+                YOR
+            </th>
+            <th></th>
+        </tr>
+    </thead>
+    <tbody>
+@foreach (var item in Model) {
+        <tr>
+            <td>
+                @item.Title
+            </td>
+            <td>
+                @item.Genre
+            </td>
+            <td>
+                @item.Duration
+            </td>
+            <td>
+                @item.YOR
+            </td>
+            <td>
+                    <a href="/Movie/Edit/@item.MovieId" class="btn btn-danger">Edit</a>
+                    <a href="/Movie/Delete/@item.MovieId" class="btn btn-danger">Delete</a>
+            </td>
+        </tr>
+}
+    </tbody>
+</table>

@@ -1,0 +1,496 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\LOQ\\OneDrive\\Desktop\\FIRST_APP_API\\Cenima\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{BF3A416F-3204-4C2A-8306-CD6DF161C68C}|Cenima\\Cenima.csproj|c:\\users\\loq\\onedrive\\desktop\\first_app_api\\cenima\\cenima\\views\\user\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BF3A416F-3204-4C2A-8306-CD6DF161C68C}|Cenima\\Cenima.csproj|solutionrelative:cenima\\views\\user\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BF3A416F-3204-4C2A-8306-CD6DF161C68C}|Cenima\\Cenima.csproj|c:\\users\\loq\\onedrive\\desktop\\first_app_api\\cenima\\cenima\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BF3A416F-3204-4C2A-8306-CD6DF161C68C}|Cenima\\Cenima.csproj|solutionrelative:cenima\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BF3A416F-3204-4C2A-8306-CD6DF161C68C}|Cenima\\Cenima.csproj|c:\\users\\loq\\onedrive\\desktop\\first_app_api\\cenima\\cenima\\repo\\implementations\\userrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BF3A416F-3204-4C2A-8306-CD6DF161C68C}|Cenima\\Cenima.csproj|solutionrelative:cenima\\repo\\implementations\\userrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BF3A416F-3204-4C2A-8306-CD6DF161C68C}|Cenima\\Cenima.csproj|c:\\users\\loq\\onedrive\\desktop\\first_app_api\\cenima\\cenima\\controllers\\moviecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BF3A416F-3204-4C2A-8306-CD6DF161C68C}|Cenima\\Cenima.csproj|solutionrelative:cenima\\controllers\\moviecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BF3A416F-3204-4C2A-8306-CD6DF161C68C}|Cenima\\Cenima.csproj|c:\\users\\loq\\onedrive\\desktop\\first_app_api\\cenima\\cenima\\views\\movie\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BF3A416F-3204-4C2A-8306-CD6DF161C68C}|Cenima\\Cenima.csproj|solutionrelative:cenima\\views\\movie\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BF3A416F-3204-4C2A-8306-CD6DF161C68C}|Cenima\\Cenima.csproj|c:\\users\\loq\\onedrive\\desktop\\first_app_api\\cenima\\cenima\\controllers\\showtimecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BF3A416F-3204-4C2A-8306-CD6DF161C68C}|Cenima\\Cenima.csproj|solutionrelative:cenima\\controllers\\showtimecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BF3A416F-3204-4C2A-8306-CD6DF161C68C}|Cenima\\Cenima.csproj|c:\\users\\loq\\onedrive\\desktop\\first_app_api\\cenima\\cenima\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BF3A416F-3204-4C2A-8306-CD6DF161C68C}|Cenima\\Cenima.csproj|solutionrelative:cenima\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BF3A416F-3204-4C2A-8306-CD6DF161C68C}|Cenima\\Cenima.csproj|c:\\users\\loq\\onedrive\\desktop\\first_app_api\\cenima\\cenima\\controllers\\bookingcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BF3A416F-3204-4C2A-8306-CD6DF161C68C}|Cenima\\Cenima.csproj|solutionrelative:cenima\\controllers\\bookingcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BF3A416F-3204-4C2A-8306-CD6DF161C68C}|Cenima\\Cenima.csproj|c:\\users\\loq\\onedrive\\desktop\\first_app_api\\cenima\\cenima\\viewmodel\\bookingvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BF3A416F-3204-4C2A-8306-CD6DF161C68C}|Cenima\\Cenima.csproj|solutionrelative:cenima\\viewmodel\\bookingvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BF3A416F-3204-4C2A-8306-CD6DF161C68C}|Cenima\\Cenima.csproj|c:\\users\\loq\\onedrive\\desktop\\first_app_api\\cenima\\cenima\\models\\booking.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BF3A416F-3204-4C2A-8306-CD6DF161C68C}|Cenima\\Cenima.csproj|solutionrelative:cenima\\models\\booking.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BF3A416F-3204-4C2A-8306-CD6DF161C68C}|Cenima\\Cenima.csproj|c:\\users\\loq\\onedrive\\desktop\\first_app_api\\cenima\\cenima\\viewmodel\\showtimevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BF3A416F-3204-4C2A-8306-CD6DF161C68C}|Cenima\\Cenima.csproj|solutionrelative:cenima\\viewmodel\\showtimevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BF3A416F-3204-4C2A-8306-CD6DF161C68C}|Cenima\\Cenima.csproj|c:\\users\\loq\\onedrive\\desktop\\first_app_api\\cenima\\cenima\\models\\showtime.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BF3A416F-3204-4C2A-8306-CD6DF161C68C}|Cenima\\Cenima.csproj|solutionrelative:cenima\\models\\showtime.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BF3A416F-3204-4C2A-8306-CD6DF161C68C}|Cenima\\Cenima.csproj|c:\\users\\loq\\onedrive\\desktop\\first_app_api\\cenima\\cenima\\repo\\implementations\\movierepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BF3A416F-3204-4C2A-8306-CD6DF161C68C}|Cenima\\Cenima.csproj|solutionrelative:cenima\\repo\\implementations\\movierepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BF3A416F-3204-4C2A-8306-CD6DF161C68C}|Cenima\\Cenima.csproj|c:\\users\\loq\\onedrive\\desktop\\first_app_api\\cenima\\cenima\\repo\\interface\\imovie.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BF3A416F-3204-4C2A-8306-CD6DF161C68C}|Cenima\\Cenima.csproj|solutionrelative:cenima\\repo\\interface\\imovie.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BF3A416F-3204-4C2A-8306-CD6DF161C68C}|Cenima\\Cenima.csproj|c:\\users\\loq\\onedrive\\desktop\\first_app_api\\cenima\\cenima\\repo\\interface\\ihall.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BF3A416F-3204-4C2A-8306-CD6DF161C68C}|Cenima\\Cenima.csproj|solutionrelative:cenima\\repo\\interface\\ihall.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BF3A416F-3204-4C2A-8306-CD6DF161C68C}|Cenima\\Cenima.csproj|c:\\users\\loq\\onedrive\\desktop\\first_app_api\\cenima\\cenima\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BF3A416F-3204-4C2A-8306-CD6DF161C68C}|Cenima\\Cenima.csproj|solutionrelative:cenima\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BF3A416F-3204-4C2A-8306-CD6DF161C68C}|Cenima\\Cenima.csproj|c:\\users\\loq\\onedrive\\desktop\\first_app_api\\cenima\\cenima\\repo\\implementations\\bookingrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BF3A416F-3204-4C2A-8306-CD6DF161C68C}|Cenima\\Cenima.csproj|solutionrelative:cenima\\repo\\implementations\\bookingrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BF3A416F-3204-4C2A-8306-CD6DF161C68C}|Cenima\\Cenima.csproj|c:\\users\\loq\\onedrive\\desktop\\first_app_api\\cenima\\cenima\\repo\\implementations\\hallrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BF3A416F-3204-4C2A-8306-CD6DF161C68C}|Cenima\\Cenima.csproj|solutionrelative:cenima\\repo\\implementations\\hallrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BF3A416F-3204-4C2A-8306-CD6DF161C68C}|Cenima\\Cenima.csproj|c:\\users\\loq\\onedrive\\desktop\\first_app_api\\cenima\\cenima\\repo\\implementations\\showtimerepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BF3A416F-3204-4C2A-8306-CD6DF161C68C}|Cenima\\Cenima.csproj|solutionrelative:cenima\\repo\\implementations\\showtimerepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BF3A416F-3204-4C2A-8306-CD6DF161C68C}|Cenima\\Cenima.csproj|c:\\users\\loq\\onedrive\\desktop\\first_app_api\\cenima\\cenima\\repo\\interface\\ibooking.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BF3A416F-3204-4C2A-8306-CD6DF161C68C}|Cenima\\Cenima.csproj|solutionrelative:cenima\\repo\\interface\\ibooking.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BF3A416F-3204-4C2A-8306-CD6DF161C68C}|Cenima\\Cenima.csproj|c:\\users\\loq\\onedrive\\desktop\\first_app_api\\cenima\\cenima\\repo\\interface\\ishowtime.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BF3A416F-3204-4C2A-8306-CD6DF161C68C}|Cenima\\Cenima.csproj|solutionrelative:cenima\\repo\\interface\\ishowtime.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BF3A416F-3204-4C2A-8306-CD6DF161C68C}|Cenima\\Cenima.csproj|c:\\users\\loq\\onedrive\\desktop\\first_app_api\\cenima\\cenima\\repo\\interface\\iuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BF3A416F-3204-4C2A-8306-CD6DF161C68C}|Cenima\\Cenima.csproj|solutionrelative:cenima\\repo\\interface\\iuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BF3A416F-3204-4C2A-8306-CD6DF161C68C}|Cenima\\Cenima.csproj|c:\\users\\loq\\onedrive\\desktop\\first_app_api\\cenima\\cenima\\migrations\\20260425102018_new.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BF3A416F-3204-4C2A-8306-CD6DF161C68C}|Cenima\\Cenima.csproj|solutionrelative:cenima\\migrations\\20260425102018_new.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BF3A416F-3204-4C2A-8306-CD6DF161C68C}|Cenima\\Cenima.csproj|c:\\users\\loq\\onedrive\\desktop\\first_app_api\\cenima\\cenima\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{BF3A416F-3204-4C2A-8306-CD6DF161C68C}|Cenima\\Cenima.csproj|solutionrelative:cenima\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BF3A416F-3204-4C2A-8306-CD6DF161C68C}|Cenima\\Cenima.csproj|c:\\users\\loq\\onedrive\\desktop\\first_app_api\\cenima\\cenima\\models\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BF3A416F-3204-4C2A-8306-CD6DF161C68C}|Cenima\\Cenima.csproj|solutionrelative:cenima\\models\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BF3A416F-3204-4C2A-8306-CD6DF161C68C}|Cenima\\Cenima.csproj|c:\\users\\loq\\onedrive\\desktop\\first_app_api\\cenima\\cenima\\models\\hall.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BF3A416F-3204-4C2A-8306-CD6DF161C68C}|Cenima\\Cenima.csproj|solutionrelative:cenima\\models\\hall.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BF3A416F-3204-4C2A-8306-CD6DF161C68C}|Cenima\\Cenima.csproj|c:\\users\\loq\\onedrive\\desktop\\first_app_api\\cenima\\cenima\\models\\movie.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BF3A416F-3204-4C2A-8306-CD6DF161C68C}|Cenima\\Cenima.csproj|solutionrelative:cenima\\models\\movie.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BF3A416F-3204-4C2A-8306-CD6DF161C68C}|Cenima\\Cenima.csproj|c:\\users\\loq\\onedrive\\desktop\\first_app_api\\cenima\\cenima\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BF3A416F-3204-4C2A-8306-CD6DF161C68C}|Cenima\\Cenima.csproj|solutionrelative:cenima\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\LOQ\\OneDrive\\Desktop\\FIRST_APP_API\\Cenima\\Cenima\\Views\\User\\Index.cshtml",
+              "RelativeDocumentMoniker": "Cenima\\Views\\User\\Index.cshtml",
+              "ToolTip": "C:\\Users\\LOQ\\OneDrive\\Desktop\\FIRST_APP_API\\Cenima\\Cenima\\Views\\User\\Index.cshtml",
+              "RelativeToolTip": "Cenima\\Views\\User\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-25T13:18:35.226Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\LOQ\\OneDrive\\Desktop\\FIRST_APP_API\\Cenima\\Cenima\\Views\\Movie\\Index.cshtml",
+              "RelativeDocumentMoniker": "Cenima\\Views\\Movie\\Index.cshtml",
+              "ToolTip": "C:\\Users\\LOQ\\OneDrive\\Desktop\\FIRST_APP_API\\Cenima\\Cenima\\Views\\Movie\\Index.cshtml",
+              "RelativeToolTip": "Cenima\\Views\\Movie\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC4AAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-25T13:04:18.718Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MovieController.cs",
+              "DocumentMoniker": "C:\\Users\\LOQ\\OneDrive\\Desktop\\FIRST_APP_API\\Cenima\\Cenima\\Controllers\\MovieController.cs",
+              "RelativeDocumentMoniker": "Cenima\\Controllers\\MovieController.cs",
+              "ToolTip": "C:\\Users\\LOQ\\OneDrive\\Desktop\\FIRST_APP_API\\Cenima\\Cenima\\Controllers\\MovieController.cs",
+              "RelativeToolTip": "Cenima\\Controllers\\MovieController.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAwwA8AAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-25T11:28:33.588Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\LOQ\\OneDrive\\Desktop\\FIRST_APP_API\\Cenima\\Cenima\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Cenima\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\LOQ\\OneDrive\\Desktop\\FIRST_APP_API\\Cenima\\Cenima\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Cenima\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAYwB0AAABaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-25T13:00:27.238Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "BookingVM.cs",
+              "DocumentMoniker": "C:\\Users\\LOQ\\OneDrive\\Desktop\\FIRST_APP_API\\Cenima\\Cenima\\ViewModel\\BookingVM.cs",
+              "RelativeDocumentMoniker": "Cenima\\ViewModel\\BookingVM.cs",
+              "ToolTip": "C:\\Users\\LOQ\\OneDrive\\Desktop\\FIRST_APP_API\\Cenima\\Cenima\\ViewModel\\BookingVM.cs",
+              "RelativeToolTip": "Cenima\\ViewModel\\BookingVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-25T12:30:57.681Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "C:\\Users\\LOQ\\OneDrive\\Desktop\\FIRST_APP_API\\Cenima\\Cenima\\Controllers\\UserController.cs",
+              "RelativeDocumentMoniker": "Cenima\\Controllers\\UserController.cs",
+              "ToolTip": "C:\\Users\\LOQ\\OneDrive\\Desktop\\FIRST_APP_API\\Cenima\\Cenima\\Controllers\\UserController.cs",
+              "RelativeToolTip": "Cenima\\Controllers\\UserController.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAAwAsAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-25T11:10:16.55Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ShowTimeController.cs",
+              "DocumentMoniker": "C:\\Users\\LOQ\\OneDrive\\Desktop\\FIRST_APP_API\\Cenima\\Cenima\\Controllers\\ShowTimeController.cs",
+              "RelativeDocumentMoniker": "Cenima\\Controllers\\ShowTimeController.cs",
+              "ToolTip": "C:\\Users\\LOQ\\OneDrive\\Desktop\\FIRST_APP_API\\Cenima\\Cenima\\Controllers\\ShowTimeController.cs",
+              "RelativeToolTip": "Cenima\\Controllers\\ShowTimeController.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAEkAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-25T11:55:31.742Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "UserRepo.cs",
+              "DocumentMoniker": "C:\\Users\\LOQ\\OneDrive\\Desktop\\FIRST_APP_API\\Cenima\\Cenima\\Repo\\Implementations\\UserRepo.cs",
+              "RelativeDocumentMoniker": "Cenima\\Repo\\Implementations\\UserRepo.cs",
+              "ToolTip": "C:\\Users\\LOQ\\OneDrive\\Desktop\\FIRST_APP_API\\Cenima\\Cenima\\Repo\\Implementations\\UserRepo.cs",
+              "RelativeToolTip": "Cenima\\Repo\\Implementations\\UserRepo.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAIwCkAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-25T10:23:46.954Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "BookingController.cs",
+              "DocumentMoniker": "C:\\Users\\LOQ\\OneDrive\\Desktop\\FIRST_APP_API\\Cenima\\Cenima\\Controllers\\BookingController.cs",
+              "RelativeDocumentMoniker": "Cenima\\Controllers\\BookingController.cs",
+              "ToolTip": "C:\\Users\\LOQ\\OneDrive\\Desktop\\FIRST_APP_API\\Cenima\\Cenima\\Controllers\\BookingController.cs",
+              "RelativeToolTip": "Cenima\\Controllers\\BookingController.cs",
+              "ViewState": "AgIAAEcAAAAAAAAAAAAuwF8AAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-25T12:35:30.745Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ShowTimeVM.cs",
+              "DocumentMoniker": "C:\\Users\\LOQ\\OneDrive\\Desktop\\FIRST_APP_API\\Cenima\\Cenima\\ViewModel\\ShowTimeVM.cs",
+              "RelativeDocumentMoniker": "Cenima\\ViewModel\\ShowTimeVM.cs",
+              "ToolTip": "C:\\Users\\LOQ\\OneDrive\\Desktop\\FIRST_APP_API\\Cenima\\Cenima\\ViewModel\\ShowTimeVM.cs",
+              "RelativeToolTip": "Cenima\\ViewModel\\ShowTimeVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-25T11:52:00.23Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "IMovie.cs",
+              "DocumentMoniker": "C:\\Users\\LOQ\\OneDrive\\Desktop\\FIRST_APP_API\\Cenima\\Cenima\\Repo\\Interface\\IMovie.cs",
+              "RelativeDocumentMoniker": "Cenima\\Repo\\Interface\\IMovie.cs",
+              "ToolTip": "C:\\Users\\LOQ\\OneDrive\\Desktop\\FIRST_APP_API\\Cenima\\Cenima\\Repo\\Interface\\IMovie.cs",
+              "RelativeToolTip": "Cenima\\Repo\\Interface\\IMovie.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-25T10:22:51.374Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "IHall.cs",
+              "DocumentMoniker": "C:\\Users\\LOQ\\OneDrive\\Desktop\\FIRST_APP_API\\Cenima\\Cenima\\Repo\\Interface\\IHall.cs",
+              "RelativeDocumentMoniker": "Cenima\\Repo\\Interface\\IHall.cs",
+              "ToolTip": "C:\\Users\\LOQ\\OneDrive\\Desktop\\FIRST_APP_API\\Cenima\\Cenima\\Repo\\Interface\\IHall.cs",
+              "RelativeToolTip": "Cenima\\Repo\\Interface\\IHall.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-25T10:23:03.022Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Booking.cs",
+              "DocumentMoniker": "C:\\Users\\LOQ\\OneDrive\\Desktop\\FIRST_APP_API\\Cenima\\Cenima\\Models\\Booking.cs",
+              "RelativeDocumentMoniker": "Cenima\\Models\\Booking.cs",
+              "ToolTip": "C:\\Users\\LOQ\\OneDrive\\Desktop\\FIRST_APP_API\\Cenima\\Cenima\\Models\\Booking.cs",
+              "RelativeToolTip": "Cenima\\Models\\Booking.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAAABQAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-25T09:40:00.241Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "ShowTimeRepo.cs",
+              "DocumentMoniker": "C:\\Users\\LOQ\\OneDrive\\Desktop\\FIRST_APP_API\\Cenima\\Cenima\\Repo\\Implementations\\ShowTimeRepo.cs",
+              "RelativeDocumentMoniker": "Cenima\\Repo\\Implementations\\ShowTimeRepo.cs",
+              "ToolTip": "C:\\Users\\LOQ\\OneDrive\\Desktop\\FIRST_APP_API\\Cenima\\Cenima\\Repo\\Implementations\\ShowTimeRepo.cs",
+              "RelativeToolTip": "Cenima\\Repo\\Implementations\\ShowTimeRepo.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAUwCgAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-25T10:24:21.22Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ShowTime.cs",
+              "DocumentMoniker": "C:\\Users\\LOQ\\OneDrive\\Desktop\\FIRST_APP_API\\Cenima\\Cenima\\Models\\ShowTime.cs",
+              "RelativeDocumentMoniker": "Cenima\\Models\\ShowTime.cs",
+              "ToolTip": "C:\\Users\\LOQ\\OneDrive\\Desktop\\FIRST_APP_API\\Cenima\\Cenima\\Models\\ShowTime.cs",
+              "RelativeToolTip": "Cenima\\Models\\ShowTime.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-25T09:25:51.345Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "IBooking.cs",
+              "DocumentMoniker": "C:\\Users\\LOQ\\OneDrive\\Desktop\\FIRST_APP_API\\Cenima\\Cenima\\Repo\\Interface\\IBooking.cs",
+              "RelativeDocumentMoniker": "Cenima\\Repo\\Interface\\IBooking.cs",
+              "ToolTip": "C:\\Users\\LOQ\\OneDrive\\Desktop\\FIRST_APP_API\\Cenima\\Cenima\\Repo\\Interface\\IBooking.cs",
+              "RelativeToolTip": "Cenima\\Repo\\Interface\\IBooking.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-25T10:23:30.025Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "MovieRepo.cs",
+              "DocumentMoniker": "C:\\Users\\LOQ\\OneDrive\\Desktop\\FIRST_APP_API\\Cenima\\Cenima\\Repo\\Implementations\\MovieRepo.cs",
+              "RelativeDocumentMoniker": "Cenima\\Repo\\Implementations\\MovieRepo.cs",
+              "ToolTip": "C:\\Users\\LOQ\\OneDrive\\Desktop\\FIRST_APP_API\\Cenima\\Cenima\\Repo\\Implementations\\MovieRepo.cs",
+              "RelativeToolTip": "Cenima\\Repo\\Implementations\\MovieRepo.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAA6wB0AAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-25T10:23:56.821Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "HallRepo.cs",
+              "DocumentMoniker": "C:\\Users\\LOQ\\OneDrive\\Desktop\\FIRST_APP_API\\Cenima\\Cenima\\Repo\\Implementations\\HallRepo.cs",
+              "RelativeDocumentMoniker": "Cenima\\Repo\\Implementations\\HallRepo.cs",
+              "ToolTip": "C:\\Users\\LOQ\\OneDrive\\Desktop\\FIRST_APP_API\\Cenima\\Cenima\\Repo\\Implementations\\HallRepo.cs",
+              "RelativeToolTip": "Cenima\\Repo\\Implementations\\HallRepo.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAgwCkAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-25T10:25:16.723Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\LOQ\\OneDrive\\Desktop\\FIRST_APP_API\\Cenima\\Cenima\\Program.cs",
+              "RelativeDocumentMoniker": "Cenima\\Program.cs",
+              "ToolTip": "C:\\Users\\LOQ\\OneDrive\\Desktop\\FIRST_APP_API\\Cenima\\Cenima\\Program.cs",
+              "RelativeToolTip": "Cenima\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-25T10:17:22.456Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "IShowTime.cs",
+              "DocumentMoniker": "C:\\Users\\LOQ\\OneDrive\\Desktop\\FIRST_APP_API\\Cenima\\Cenima\\Repo\\Interface\\IShowTime.cs",
+              "RelativeDocumentMoniker": "Cenima\\Repo\\Interface\\IShowTime.cs",
+              "ToolTip": "C:\\Users\\LOQ\\OneDrive\\Desktop\\FIRST_APP_API\\Cenima\\Cenima\\Repo\\Interface\\IShowTime.cs",
+              "RelativeToolTip": "Cenima\\Repo\\Interface\\IShowTime.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-25T10:23:17.308Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "BookingRepo.cs",
+              "DocumentMoniker": "C:\\Users\\LOQ\\OneDrive\\Desktop\\FIRST_APP_API\\Cenima\\Cenima\\Repo\\Implementations\\BookingRepo.cs",
+              "RelativeDocumentMoniker": "Cenima\\Repo\\Implementations\\BookingRepo.cs",
+              "ToolTip": "C:\\Users\\LOQ\\OneDrive\\Desktop\\FIRST_APP_API\\Cenima\\Cenima\\Repo\\Implementations\\BookingRepo.cs",
+              "RelativeToolTip": "Cenima\\Repo\\Implementations\\BookingRepo.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAcwCkAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-25T10:25:37.063Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "IUser.cs",
+              "DocumentMoniker": "C:\\Users\\LOQ\\OneDrive\\Desktop\\FIRST_APP_API\\Cenima\\Cenima\\Repo\\Interface\\IUser.cs",
+              "RelativeDocumentMoniker": "Cenima\\Repo\\Interface\\IUser.cs",
+              "ToolTip": "C:\\Users\\LOQ\\OneDrive\\Desktop\\FIRST_APP_API\\Cenima\\Cenima\\Repo\\Interface\\IUser.cs",
+              "RelativeToolTip": "Cenima\\Repo\\Interface\\IUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-25T10:22:40.267Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "20260425102018_new.cs",
+              "DocumentMoniker": "C:\\Users\\LOQ\\OneDrive\\Desktop\\FIRST_APP_API\\Cenima\\Cenima\\Migrations\\20260425102018_new.cs",
+              "RelativeDocumentMoniker": "Cenima\\Migrations\\20260425102018_new.cs",
+              "ToolTip": "C:\\Users\\LOQ\\OneDrive\\Desktop\\FIRST_APP_API\\Cenima\\Cenima\\Migrations\\20260425102018_new.cs",
+              "RelativeToolTip": "Cenima\\Migrations\\20260425102018_new.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-25T10:20:19.014Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\LOQ\\OneDrive\\Desktop\\FIRST_APP_API\\Cenima\\Cenima\\appsettings.json",
+              "RelativeDocumentMoniker": "Cenima\\appsettings.json",
+              "ToolTip": "C:\\Users\\LOQ\\OneDrive\\Desktop\\FIRST_APP_API\\Cenima\\Cenima\\appsettings.json",
+              "RelativeToolTip": "Cenima\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAACiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-25T10:15:44.603Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\LOQ\\OneDrive\\Desktop\\FIRST_APP_API\\Cenima\\Cenima\\Models\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "Cenima\\Models\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\LOQ\\OneDrive\\Desktop\\FIRST_APP_API\\Cenima\\Cenima\\Models\\AppDbContext.cs",
+              "RelativeToolTip": "Cenima\\Models\\AppDbContext.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAowCcAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-25T09:53:13.489Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Movie.cs",
+              "DocumentMoniker": "C:\\Users\\LOQ\\OneDrive\\Desktop\\FIRST_APP_API\\Cenima\\Cenima\\Models\\Movie.cs",
+              "RelativeDocumentMoniker": "Cenima\\Models\\Movie.cs",
+              "ToolTip": "C:\\Users\\LOQ\\OneDrive\\Desktop\\FIRST_APP_API\\Cenima\\Cenima\\Models\\Movie.cs",
+              "RelativeToolTip": "Cenima\\Models\\Movie.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAwBAAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-25T09:25:13.105Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Hall.cs",
+              "DocumentMoniker": "C:\\Users\\LOQ\\OneDrive\\Desktop\\FIRST_APP_API\\Cenima\\Cenima\\Models\\Hall.cs",
+              "RelativeDocumentMoniker": "Cenima\\Models\\Hall.cs",
+              "ToolTip": "C:\\Users\\LOQ\\OneDrive\\Desktop\\FIRST_APP_API\\Cenima\\Cenima\\Models\\Hall.cs",
+              "RelativeToolTip": "Cenima\\Models\\Hall.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-25T09:25:34.012Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\LOQ\\OneDrive\\Desktop\\FIRST_APP_API\\Cenima\\Cenima\\Models\\User.cs",
+              "RelativeDocumentMoniker": "Cenima\\Models\\User.cs",
+              "ToolTip": "C:\\Users\\LOQ\\OneDrive\\Desktop\\FIRST_APP_API\\Cenima\\Cenima\\Models\\User.cs",
+              "RelativeToolTip": "Cenima\\Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-25T09:25:25.612Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
